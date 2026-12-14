@@ -85,9 +85,9 @@
 - **初始版本发布**：基于 Kotlin、Jetpack Compose、Room 与 Android Health Connect 搭建纯本地健康追踪应用。
 - 支持今日健康总览、日/周/月/年统计图表、手动生理周期记录与预测、SAF JSON 备份导入导出以及后台定时同步。
 
-[Unreleased]: https://github.com/charlotteamian/Vita/compare/v0.3.2...HEAD
-[0.3.2]: https://github.com/charlotteamian/Vita/compare/v0.3.1...v0.3.2
-[0.3.1]: https://github.com/charlotteamian/Vita/compare/v0.3.0...v0.3.1
-[0.3.0]: https://github.com/charlotteamian/Vita/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/charlotteamian/Vita/releases/tag/v0.2.0
-[0.1.0]: https://github.com/charlotteamian/Vita/releases/tag/v0.1.0
+[Unreleased]: https://github.com/charlottezlj/Vita/compare/v0.3.2...HEAD
+[0.3.2]: https://github.com/charlottezlj/Vita/compare/v0.3.1...v0.3.2
+[0.3.1]: https://github.com/charlottezlj/Vita/compare/v0.3.0...v0.3.1
+[0.3.0]: https://github.com/charlottezlj/Vita/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/charlottezlj/Vita/releases/tag/v0.2.0
+[0.1.0]: https://github.com/charlottezlj/Vita/releases/tag/v0.1.0

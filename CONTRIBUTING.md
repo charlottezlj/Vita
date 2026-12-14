@@ -82,7 +82,7 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 
 ## Pull Request 流程
 
-1. 先搜索现有 [Issues](https://github.com/charlotteamian/Vita/issues) 或新建 Issue 讨论较大的架构/功能改动。
+1. 先搜索现有 [Issues](https://github.com/charlottezlj/Vita/issues) 或新建 Issue 讨论较大的架构/功能改动。
 2. Fork 仓库并从 `main` 拉出语义清晰的分支（如 `fix/sleep-timezone`、`feat/metric-unit-toggle`）。
 3. 保持提交原子化、说明清晰，为新逻辑或修复的 Bug 补充单元测试。
 4. 若修改了界面，请在 PR 描述中附上深色/浅色模式截图（**请务必使用脱敏或测试数据，勿暴露个人隐私与真实凭据**）。

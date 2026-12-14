@@ -11,7 +11,7 @@ Vita 在 `app/build.gradle.kts` 中提供三种构建类型，分别面向开源
 | 构建类型 | 包名 (`applicationId`) | 特性 | 适用场景 |
 |---|---|---|---|
 | **`release`**（开源标准构建） | `com.vita.healthtracker` | 启用 R8 代码混淆与资源缩减（`isMinifyEnabled = true`、`isShrinkResources = true`），非可调试 | 自行从源码编译、社区 Fork 或使用自有签名证书独立分发 |
-| **`personal`**（官方 GitHub OTA 渠道） | `com.vita.healthtracker.debug` | `isDebuggable = false`，绑定 `distribution.properties` 中锁定的发布证书指纹 | 本仓库 [charlotteamian/Vita](https://github.com/charlotteamian/Vita) 的官方 GitHub Releases 渠道，确保已有用户原地无损覆盖升级 |
+| **`personal`**（官方 GitHub OTA 渠道） | `com.vita.healthtracker.debug` | `isDebuggable = false`，绑定 `distribution.properties` 中锁定的发布证书指纹 | 本仓库 [charlottezlj/Vita](https://github.com/charlottezlj/Vita) 的官方 GitHub Releases 渠道，确保已有用户原地无损覆盖升级 |
 | **`debug`**（本地开发构建） | `com.vita.healthtracker.debug` | `versionNameSuffix = "-debug"`，使用本机开发签名 | 日常开发与本地调试（不可直接覆盖官方 OTA 安装包） |
 
 ### 官方 OTA 渠道的稳定发布身份
@@ -20,7 +20,7 @@ Vita 在 `app/build.gradle.kts` 中提供三种构建类型，分别面向开源
 
 ```text
 applicationId=com.vita.healthtracker.debug
-updateRepository=charlotteamian/Vita
+updateRepository=charlottezlj/Vita
 signingCertificateSha256=71b7801a44bd4ee9227e4c0e97e40c5b4b9432db68622a18c0aa58e65c7bb048
 ```
 
@@ -38,7 +38,7 @@ signingCertificateSha256=71b7801a44bd4ee9227e4c0e97e40c5b4b9432db68622a18c0aa58e
 4. 通过以下任一方式触发 **Publish Android update**（`.github/workflows/android-release.yml`）：
    - 在 GitHub 仓库进入 **Actions → Publish Android update → Run workflow**，选择 `main` 分支运行；或
    - 推送与 `version.properties` 匹配的语义化标签（例如 `v0.3.0`）。请勿同时手动触发并推送同一标签。
-5. 发布完成后，检查 [GitHub Releases](https://github.com/charlotteamian/Vita/releases) 页面中的版本说明与全部附件。
+5. 发布完成后，检查 [GitHub Releases](https://github.com/charlottezlj/Vita/releases) 页面中的版本说明与全部附件。
 
 > 发布门禁（`scripts/check_release_version.py`）会自动拒绝重复标签、版本号倒退或缺少 `release-manifest.json` 的历史基线；若需修复已发布版本的问题，应递增版本并发布新版本，而非篡改旧 Release 附件或覆盖旧标签。
 

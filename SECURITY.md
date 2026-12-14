@@ -17,7 +17,7 @@
 
 请通过 GitHub 私有安全通告渠道提交报告：
 
-- 👉 [提交私有安全报告（GitHub Security Advisories）](https://github.com/charlotteamian/Vita/security/advisories/new)
+- 👉 [提交私有安全报告（GitHub Security Advisories）](https://github.com/charlottezlj/Vita/security/advisories/new)
 
 请在报告中尽量提供以下信息（提交前请先脱敏个人健康数据与真实密钥）：
 

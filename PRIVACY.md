@@ -35,7 +35,7 @@ Vita 默认离线运行，并在系统层与应用层均禁止明文 HTTP（`use
 | **Garmin 同步（可选）** | `connect.garmin.com` / `connect.garmin.cn` | 你主动登录国际区或中国区账号并执行同步（或开启后台同步） | 设备直连 Garmin 官方服务拉取你的个人健康与运动数据；不经过任何 Vita 中转服务器。 |
 | **AI 洞察（可选 BYOK）** | 你在设置中选定服务商的 HTTPS 端点（DeepSeek / Claude / OpenAI / Kimi / 通义千问 / 智谱 / Gemini / OpenRouter / 自定义 HTTPS OpenAI 兼容端点） | 你主动填写自己的 API Key、确认数据发送提示，并手动点击生成「今日简报」或「趋势分析」 | 仅在主动触发时发送聚合健康摘要、睡眠/运动统计、情绪标签与备注、习惯完成概况，以及（仅当开启周期追踪且存在记录时）周期摘要。数据留存、处理条款与计费均遵循所选 AI 服务商的隐私政策。 |
 | **天气背景（可选）** | `https://api.open-meteo.com` | 你在设置中显式开启天气并授予「大致位置」（`ACCESS_COARSE_LOCATION`）权限 | 请求前会将经纬度四舍五入至小数点后 1 位（约 **11 km** 粗略网格精度），从不请求或传输精确 GPS 坐标。 |
-| **应用更新检查（可选）** | `https://api.github.com/repos/charlotteamian/Vita/releases/latest`、`github.com`、`release-assets.githubusercontent.com` | 你在设置页手动点击「检查更新」 | 获取最新 Release 元数据与安装包；下载后在本地校验包名、版本号、固定签名证书 SHA-256 与 APK 文件 SHA-256，校验通过后交由 Android 系统安装器由你确认安装。 |
+| **应用更新检查（可选）** | `https://api.github.com/repos/charlottezlj/Vita/releases/latest`、`github.com`、`release-assets.githubusercontent.com` | 你在设置页手动点击「检查更新」 | 获取最新 Release 元数据与安装包；下载后在本地校验包名、版本号、固定签名证书 SHA-256 与 APK 文件 SHA-256，校验通过后交由 Android 系统安装器由你确认安装。 |
 
 ## 5. 你的控制权与一键清除全部数据
 

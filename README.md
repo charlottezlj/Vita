@@ -5,8 +5,8 @@
 <p><strong>本地优先、隐私友好的 Android 个人健康与生活追踪助手</strong></p>
 
 <p>
-  <a href="https://github.com/charlotteamian/Vita/releases/latest"><img src="https://img.shields.io/github/v/release/charlotteamian/Vita?style=flat-square&label=Release" alt="Latest Release" /></a>
-  <a href="https://github.com/charlotteamian/Vita/actions/workflows/android-ci.yml"><img src="https://github.com/charlotteamian/Vita/actions/workflows/android-ci.yml/badge.svg" alt="Android CI" /></a>
+  <a href="https://github.com/charlottezlj/Vita/releases/latest"><img src="https://img.shields.io/github/v/release/charlottezlj/Vita?style=flat-square&label=Release" alt="Latest Release" /></a>
+  <a href="https://github.com/charlottezlj/Vita/actions/workflows/android-ci.yml"><img src="https://github.com/charlottezlj/Vita/actions/workflows/android-ci.yml/badge.svg" alt="Android CI" /></a>
   <img src="https://img.shields.io/badge/Android-9%2B%20(API%2028%2B)-3DDC84?style=flat-square" alt="Android 9+" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -15,7 +15,7 @@
   <a href="README.en.md">English</a> ·
   <a href="PRIVACY.md">隐私声明</a> ·
   <a href="CHANGELOG.md">更新日志</a> ·
-  <a href="https://github.com/charlotteamian/Vita/releases/latest">下载 APK</a>
+  <a href="https://github.com/charlottezlj/Vita/releases/latest">下载 APK</a>
 </p>
 
 </div>
@@ -59,7 +59,7 @@ Vita 将手环、手表与日常记录统一保存在你自己的手机里，**�
 
 ## 安装与构建
 
-前往 [GitHub Releases](https://github.com/charlotteamian/Vita/releases/latest) 下载最新签名 APK 安装使用。
+前往 [GitHub Releases](https://github.com/charlottezlj/Vita/releases/latest) 下载最新签名 APK 安装使用。
 
 > **覆盖升级提示**：保留数据升级时请直接覆盖安装新版本 APK，**切勿先卸载旧版**，否则应用私有数据会被系统一并删除。
 

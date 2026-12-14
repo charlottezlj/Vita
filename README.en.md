@@ -5,8 +5,8 @@
 <p><strong>Local-First, Privacy-Focused Personal Health &amp; Life Tracker for Android</strong></p>
 
 <p>
-  <a href="https://github.com/charlotteamian/Vita/releases/latest"><img src="https://img.shields.io/github/v/release/charlotteamian/Vita?style=flat-square&label=Release" alt="Latest Release" /></a>
-  <a href="https://github.com/charlotteamian/Vita/actions/workflows/android-ci.yml"><img src="https://github.com/charlotteamian/Vita/actions/workflows/android-ci.yml/badge.svg" alt="Android CI" /></a>
+  <a href="https://github.com/charlottezlj/Vita/releases/latest"><img src="https://img.shields.io/github/v/release/charlottezlj/Vita?style=flat-square&label=Release" alt="Latest Release" /></a>
+  <a href="https://github.com/charlottezlj/Vita/actions/workflows/android-ci.yml"><img src="https://github.com/charlottezlj/Vita/actions/workflows/android-ci.yml/badge.svg" alt="Android CI" /></a>
   <img src="https://img.shields.io/badge/Android-9%2B%20(API%2028%2B)-3DDC84?style=flat-square" alt="Android 9+" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -15,7 +15,7 @@
   <a href="README.md">简体中文</a> ·
   <a href="PRIVACY.md">Privacy Notice</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="https://github.com/charlotteamian/Vita/releases/latest">Download APK</a>
+  <a href="https://github.com/charlottezlj/Vita/releases/latest">Download APK</a>
 </p>
 
 </div>
@@ -59,7 +59,7 @@ Vita keeps your watch, phone, and daily wellbeing records on your own device —
 
 ## Installation & Build
 
-Download the latest signed APK from [GitHub Releases](https://github.com/charlotteamian/Vita/releases/latest).
+Download the latest signed APK from [GitHub Releases](https://github.com/charlottezlj/Vita/releases/latest).
 
 > **Upgrade note**: Install new APKs directly over the existing version to keep your data — **do not uninstall first**, as Android deletes private app data on uninstall.
 
