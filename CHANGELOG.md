@@ -6,6 +6,15 @@
 
 ---
 
+## [0.3.3] - 2026-12-14
+
+更新 GitHub 仓库迁移至 `charlottezlj/Vita` 后的应用内更新源配置与发布流水线校验。
+
+### Changed
+- **应用内更新源迁移**：将 `distribution.properties` 中的 `updateRepository` 更新为 `charlottezlj/Vita`，并同步更新发布工作流与项目文档链接，确保后续可直接在「设置 → 检查更新」获取新版本。
+
+---
+
 ## [0.3.2] - 2026-12-06
 
 排版对齐优化、AI 解读与行动建议卡片重设计及前台保活提示改进。
@@ -85,7 +94,8 @@
 - **初始版本发布**：基于 Kotlin、Jetpack Compose、Room 与 Android Health Connect 搭建纯本地健康追踪应用。
 - 支持今日健康总览、日/周/月/年统计图表、手动生理周期记录与预测、SAF JSON 备份导入导出以及后台定时同步。
 
-[Unreleased]: https://github.com/charlottezlj/Vita/compare/v0.3.2...HEAD
+[Unreleased]: https://github.com/charlottezlj/Vita/compare/v0.3.3...HEAD
+[0.3.3]: https://github.com/charlottezlj/Vita/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/charlottezlj/Vita/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/charlottezlj/Vita/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/charlottezlj/Vita/compare/v0.2.0...v0.3.0
